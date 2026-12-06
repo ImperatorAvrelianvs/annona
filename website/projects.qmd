@@ -1,0 +1,14 @@
+---
+title: "Projects"
+toc: false
+---
+
+Interactive research projects in mathematics, history and computational modelling.
+
+## [ANNONA — The Tyranny of the Wagon](projects/annona/index.qmd)
+
+[![The ANNONA interactive atlas, showing the Roman grain network and its controls.](projects/annona/preview.webp)](projects/annona/index.qmd)
+
+An interactive historical-economic atlas exploring grain allocation across the Roman world, c. AD 164. Compare centralized optimal transport, distributed routing and gradient-based learning; change regional harvests and watch the consequences unfold across the reconstructed network.
+
+[Explore the simulator](projects/annona/index.qmd) · [Read the mathematical and historical discussion](projects/annona/methodology.qmd)

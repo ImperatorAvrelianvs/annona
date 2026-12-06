@@ -1,0 +1,39 @@
+---
+title: "ANNONA — The Tyranny of the Wagon"
+subtitle: "A historical economic atlas · c. AD 164"
+toc: false
+page-layout: full
+---
+
+A study of how grain can be allocated across a network when no individual settlement knows the requirements of the entire system. Explore the four algorithm modes, select any settlement, or change a region's harvest and consumption to compute a new scenario.
+
+[Open the atlas in a separate tab](atlas.html){target="_blank" rel="noopener"} · [Read the accompanying article](methodology.qmd)
+
+```{=html}
+<div style="width:100%;max-width:1800px;margin:0 auto">
+<iframe id="annona-atlas" src="atlas.html" title="ANNONA interactive Roman grain logistics atlas" loading="lazy" style="width:100%;height:1100px;border:0;display:block;background:#f4ead8" allowfullscreen></iframe>
+</div>
+<script>
+(() => {
+  const frame = document.getElementById('annona-atlas');
+  let observer;
+  frame.addEventListener('load', () => {
+    try {
+      const doc = frame.contentDocument;
+      const resize = () => {
+        const height = Math.ceil(doc.body.scrollHeight);
+        if (height > 0 && Math.abs(frame.clientHeight - height) > 2) frame.style.height = height + 'px';
+      };
+      if (observer) observer.disconnect();
+      observer = new ResizeObserver(resize);
+      observer.observe(doc.body);
+      resize();
+    } catch (_) {
+      // If embedding is restricted, the standalone atlas link remains usable.
+    }
+  });
+})();
+</script>
+```
+
+The network and archaeological road candidates come from ORBIS and Itiner-e. The demographic and agricultural inputs are a reconstructed scenario, not measured AD 164 grain production. Gold denotes allocated grain; blue denotes routing information. Bellman–Ford's optional gold consignment is hypothetical. Animation speed is illustrative, not a simulation of historical journey time. See the article and the attribution at the bottom of the atlas for sources and limitations.
