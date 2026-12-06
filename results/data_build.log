@@ -1,0 +1,54 @@
+{
+  "baseline_year": 164,
+  "nodes": 677,
+  "edges": 2208,
+  "economic_nodes": 566,
+  "routing_only_nodes": 111,
+  "population": 61200000.00000001,
+  "supply_t": 14577006.820196068,
+  "demand_t": 12368117.214903595,
+  "strong_components": 1,
+  "coordinate_swaps": 3,
+  "distance_anomalies": 6,
+  "crop_cells": 75279,
+  "urban_anchor_count": 31,
+  "reference_audit": [
+    {
+      "member": "general_files/maxln_cr.asc",
+      "role": "land",
+      "global_shape": [
+        2160,
+        4320
+      ],
+      "window_shape": [
+        444,
+        720
+      ],
+      "valid_cells": 229969,
+      "nodata": -9999.0,
+      "units": "km2"
+    },
+    {
+      "member": "general_files/garea_cr.asc",
+      "role": "area",
+      "global_shape": [
+        2160,
+        4320
+      ],
+      "window_shape": [
+        444,
+        720
+      ],
+      "valid_cells": 229969,
+      "nodata": -9999.0,
+      "units": "km2"
+    }
+  ],
+  "regions_all_same_sign": [
+    "Sardinia_Corsica"
+  ],
+  "western_major_adjusted_sites": 22,
+  "western_supply_factor": 0.9,
+  "western_demand_factor": 1.15,
+  "scope": "scenario anchored to AD164; not dated HYDE population/cropland; complete ORBIS topology; targeted western major-site sensitivity"
+}

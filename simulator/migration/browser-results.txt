@@ -1,0 +1,3 @@
+PASS 1440px: 677 vertices, 27 non-overlapping labels; all four modes and frozen flow arrays; playback; arbitrary BF endpoints, map picking, route recovery, demo particles and bottleneck rejection; routing roles; offline; no JS errors/overflow
+PASS 390px: 677 vertices, 8 non-overlapping labels; all four modes and frozen flow arrays; playback; arbitrary BF endpoints, map picking, route recovery, demo particles and bottleneck rejection; routing roles; offline; no JS errors/overflow
+PASS reduced motion in both visual grammars

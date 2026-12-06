@@ -1,0 +1,26 @@
+{
+  "segments_input": 14769,
+  "segments_date_eligible": 14666,
+  "segments_date_excluded": 103,
+  "chronology_unknown": 14581,
+  "geometry_vertices": 744433,
+  "graph_edges": 749010,
+  "inferred_junction_edges": 290,
+  "components": 11,
+  "orbis_directed_road_links": 978,
+  "accepted": 954,
+  "unmatched": 24,
+  "match_rate": 0.9754601226993865,
+  "unmatched_reasons": {
+    "endpoint farther than 8 km from eligible road vertex": 12,
+    "route length inconsistent with ORBIS link": 12
+  },
+  "settings": {
+    "year": 164,
+    "projected_simplification_m": 50.0,
+    "projected_densification_m": 750.0,
+    "junction_ground_m": 200.0,
+    "site_snap_km": 8.0
+  },
+  "note": "Geometry candidate only; unmatched edges retain ORBIS topology and cost, no invented geometry. Other transport modes not geometrically matched."
+}

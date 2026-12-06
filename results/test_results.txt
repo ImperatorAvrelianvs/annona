@@ -1,0 +1,15 @@
+test_bellman_ford (test_algorithms.Algorithms.test_bellman_ford) ... ok
+test_empty_supply (test_algorithms.Algorithms.test_empty_supply) ... ok
+test_greedy_counterexample (test_algorithms.Algorithms.test_greedy_counterexample) ... ok
+test_local_update (test_algorithms.Algorithms.test_local_update) ... ok
+test_multiedges (test_algorithms.Algorithms.test_multiedges) ... ok
+test_random_ssp_lp_and_repair (test_algorithms.Algorithms.test_random_ssp_lp_and_repair) ... ok
+test_real_network_ssp (test_algorithms.Algorithms.test_real_network_ssp) ... ok
+test_shortage_and_capacity (test_algorithms.Algorithms.test_shortage_and_capacity) ... ok
+test_static_bound (test_algorithms.Algorithms.test_static_bound) ... ok
+test_frozen_release_consistency (test_release.Release.test_frozen_release_consistency) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.424s
+
+OK

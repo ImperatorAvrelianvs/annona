@@ -1,0 +1,3 @@
+region,reference_supply_t,reference_demand_t,reference_net_surplus_t,reference_deficit_sites,adjusted_supply_t,adjusted_demand_t,adjusted_net_surplus_t,adjusted_deficit_sites
+Gaul_Germany,2424093.7500000005,1800000.0,624093.7500000005,6,2382399.435468211,1860205.723606811,522193.7118613999,9
+Iberia,1974375.0,1500000.0000000002,474375.0,7,1922888.6347278564,1567911.491296783,354977.1434310732,11

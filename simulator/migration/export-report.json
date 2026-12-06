@@ -1,0 +1,15 @@
+{
+  "nodes": 677,
+  "economic_nodes": 566,
+  "edges": 2208,
+  "matched_roads": 954,
+  "abstract_edges": 1254,
+  "road_vertices_before": 243968,
+  "road_vertices_after": 24662,
+  "hausdorff_map_units": 0.19995289310423606,
+  "display_scale_kt": 350,
+  "max_export_flow_kt": 335.63813272321613,
+  "pgd_checkpoints": 68,
+  "dynamic_frames": 384,
+  "routing_frames": 62
+}

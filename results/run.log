@@ -1,0 +1,13 @@
+Centralized SSP = LP: 1162.0328309319414
+Bellman–Ford distances equal Dijkstra
+PGD final relative gaps: [{'method': 'Theoretical step', 'relative_gap': 3.769104600243784}, {'method': 'Calibrated step', 'relative_gap': 0.1631853479191431}]
+Dynamic: smooth
+Dynamic: shock
+scenario    method  total_regret  total_violation_kt  total_shortage_kt  unavoidable_shortage_kt  avoidable_shortage_kt  total_revision_kt  total_realized_cost  total_optimal_cost
+  smooth       OGD  88214.187566        6.888604e+01        2928.451475             7.030199e-10            2928.451475          78.405951        141454.053432        53239.865866
+  smooth     Fixed 111405.749663        0.000000e+00        4007.530666             7.030199e-10            4007.530666           0.000000        164645.615529        53239.865866
+  smooth Lagged LP  37767.744342        3.375078e-14        1495.621555             7.030199e-10            1495.621555           0.000000         91007.610208        53239.865866
+   shock       OGD 283462.373127        9.072169e+01       13601.998908             6.825113e-10           13601.998908         102.583115        409292.671318       125830.298191
+   shock     Fixed 310281.403531        0.000000e+00       14866.174114             6.825113e-10           14866.174114           0.000000        436111.701722       125830.298191
+   shock Lagged LP  60640.577652        2.433609e-13        2741.427407             6.825113e-10            2741.427407           0.000000        186470.875843       125830.298191
+{'dynamic_oracle': 'Independent HiGHS LP; same objective as SSP, validated on static scenarios', 'M': 25.0, 'rho': 0.02, 'delta': 1.0, 'lambda_penalty': 14.52, 'static_rounds': 200000, 'static_calibrated_eta': 0.003, 'dynamic_calibrated_eta': 0.002, 'dynamic_periods': 48, 'online_initialization': 'repaired calibrated distributed PGD plan', 'ssp_lp_error': 3.4583536034915596e-10, 'ssp_augmentations': 1230, 'ssp_objective': 1162.0328309319414, 'ssp_cost': 1162.0328309315985, 'ssp_shortage': 1.3713780111501706e-11, 'seed_calibration': 202601, 'seed_smooth': 202602, 'seed_shock': 202603, 'elapsed_seconds': 37.546043123000345, 'quick': False}

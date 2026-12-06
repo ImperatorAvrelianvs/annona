@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "model_inputs_sha256": "6f501be4317532deb5f78301a7432513b7e4e1dbe7812655927458c689b129b8",
+  "nodes": 677,
+  "arcs": 2208,
+  "economic_sites": 566,
+  "matched_road_arcs": 954,
+  "pgd_checkpoints_recomputed": 68,
+  "dynamic_feasible_frames_recomputed": 384,
+  "dynamic_plans_recomputed": 288,
+  "baseline_ssp_objective": 1162.0328309319416,
+  "western": {
+    "Gaul_Germany": {
+      "economic_sites": 61,
+      "deficit_sites": 9,
+      "active_internal_arcs": 16,
+      "internal_edge_throughput_kt": 149.2768832009559,
+      "outbound_edge_throughput_kt": 30.87108672640761
+    },
+    "Iberia": {
+      "economic_sites": 43,
+      "deficit_sites": 11,
+      "active_internal_arcs": 19,
+      "internal_edge_throughput_kt": 299.5692621706871,
+      "outbound_edge_throughput_kt": 50.548578896327626
+    }
+  },
+  "checks": [
+    "raw ORBIS topology and values",
+    "array/CSV alignment",
+    "regional population, land and production accounting; exactly 22 targeted western site adjustments",
+    "source hashes (when present)",
+    "road-path provenance and endpoint alignment",
+    "static objective and physical feasibility",
+    "BF histories and Dijkstra",
+    "PGD checkpoints and bounds",
+    "dynamic replay, no lookahead, physical repair, regret and bound"
+  ]
+}

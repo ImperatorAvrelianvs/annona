@@ -1,0 +1,2 @@
+PASS polyline arc length/direction, candidate vs abstract geometry, monotone fixed flow encoding and stroke cap
+PASS 677 BF origins, 458329 ordered endpoint pairs incl. self-pairs; all recovered costs match Dijkstra, all paths continuous, all bottlenecks verified; maximum 46 rounds incl. stability check; frozen Roma/Alexandria traces agree; parallel links, disconnected and invalid quantity cases

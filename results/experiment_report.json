@@ -1,0 +1,22 @@
+{
+  "dynamic_oracle": "Independent HiGHS LP; same objective as SSP, validated on static scenarios",
+  "M": 25.0,
+  "rho": 0.02,
+  "delta": 1.0,
+  "lambda_penalty": 14.52,
+  "static_rounds": 200000,
+  "static_calibrated_eta": 0.003,
+  "dynamic_calibrated_eta": 0.002,
+  "dynamic_periods": 48,
+  "online_initialization": "repaired calibrated distributed PGD plan",
+  "ssp_lp_error": 3.4583536034915596e-10,
+  "ssp_augmentations": 1230,
+  "ssp_objective": 1162.0328309319414,
+  "ssp_cost": 1162.0328309315985,
+  "ssp_shortage": 1.3713780111501706e-11,
+  "seed_calibration": 202601,
+  "seed_smooth": 202602,
+  "seed_shock": 202603,
+  "elapsed_seconds": 37.546043123000345,
+  "quick": false
+}

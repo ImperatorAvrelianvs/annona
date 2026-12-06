@@ -1,0 +1,37 @@
+==== unit (exit 0) ====
+test_bellman_ford (test_algorithms.Algorithms.test_bellman_ford) ... ok
+test_empty_supply (test_algorithms.Algorithms.test_empty_supply) ... ok
+test_greedy_counterexample (test_algorithms.Algorithms.test_greedy_counterexample) ... ok
+test_local_update (test_algorithms.Algorithms.test_local_update) ... ok
+test_multiedges (test_algorithms.Algorithms.test_multiedges) ... ok
+test_random_ssp_lp_and_repair (test_algorithms.Algorithms.test_random_ssp_lp_and_repair) ... ok
+test_real_network_ssp (test_algorithms.Algorithms.test_real_network_ssp) ... ok
+test_shortage_and_capacity (test_algorithms.Algorithms.test_shortage_and_capacity) ... ok
+test_static_bound (test_algorithms.Algorithms.test_static_bound) ... ok
+test_frozen_release_consistency (test_release.Release.test_frozen_release_consistency) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.823s
+
+OK
+==== scenario (exit 0) ====
+PASS custom static Egypt 1 SSP/LP objective 1162.0328309315955
+PASS custom static Gaul_Germany 0.6 SSP/LP objective 6865.3718272864935
+PASS custom static Egypt 0 SSP/LP objective 21713.83381868899
+PASS 12-period live shock: all four strategies, 48 feasible frames, oracle/LP, online timing and Python/JS updates
+==== live (exit 0) ====
+PASS 1440px: embedded Web Worker, SSP/OGD scenario, playback, analytics, CSV export, no page errors
+PASS 390px: embedded Web Worker, SSP/OGD scenario, playback, analytics, CSV export, no page errors
+==== browser (exit 0) ====
+PASS 1440px: 677 vertices, 27 non-overlapping labels; all four modes and frozen flow arrays; playback; arbitrary BF endpoints, map picking, route recovery, demo particles and bottleneck rejection; routing roles; offline; no JS errors/overflow
+PASS 390px: 677 vertices, 8 non-overlapping labels; all four modes and frozen flow arrays; playback; arbitrary BF endpoints, map picking, route recovery, demo particles and bottleneck rejection; routing roles; offline; no JS errors/overflow
+PASS reduced motion in both visual grammars
+==== render (exit 0) ====
+PASS polyline arc length/direction, candidate vs abstract geometry, monotone fixed flow encoding and stroke cap
+==== same-origin iframe harness ====
+PASS 1440px: same-origin srcdoc embedded atlas loads, resizes, routes and interacts without horizontal overflow
+PASS 390px: same-origin srcdoc embedded atlas loads, resizes, routes and interacts without horizontal overflow
+NOTE: local HTTP navigation blocked by administrator; Quarto unavailable. No claim of actual Quarto deployment.
+==== prior exhaustive routing audit (unchanged routing engine) ====
+PASS polyline arc length/direction, candidate vs abstract geometry, monotone fixed flow encoding and stroke cap
+PASS 677 BF origins, 458329 ordered endpoint pairs incl. self-pairs; all recovered costs match Dijkstra, all paths continuous, all bottlenecks verified; maximum 46 rounds incl. stability check; frozen Roma/Alexandria traces agree; parallel links, disconnected and invalid quantity cases
