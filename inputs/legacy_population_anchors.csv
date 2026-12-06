@@ -1,0 +1,117 @@
+id,name,region,lon,lat,urban_anchor,anchor_basis,urban_only
+50327,Roma,Italy,12.485,41.891,923406.0,Hanson-Ortman,1
+50286,Ostia/Portus,Italy,12.287,41.754,35017.0,Hanson-Ortman Ostia proxy,1
+50322,Puteoli,Italy,14.106,40.83,,no separate urban anchor; remainder spatially allocated,0
+50268,Neapolis,Italy,14.233,40.84,15086.0,Hanson-Ortman Neapolis; tentative identification,0
+50251,Mediolanum,Italy,9.187,45.463,,no separate urban anchor; remainder spatially allocated,0
+50323,Ravenna,Italy,12.212,44.423,,no separate urban anchor; remainder spatially allocated,0
+50034,Aquileia,Italy,13.364,45.767,19667.0,Hanson-Ortman Aquleia,0
+50307,Pisae,Italy,10.396,43.715,,no separate urban anchor; remainder spatially allocated,0
+50134,Cosa,Italy,11.288,42.406,,no separate urban anchor; remainder spatially allocated,0
+50086,Brundisium,Italy,17.938,40.635,,no separate urban anchor; remainder spatially allocated,0
+50377,Tarentum,Italy,17.239,40.468,,no separate urban anchor; remainder spatially allocated,0
+50714,Panormus,Sicily,13.318,38.117,,no separate urban anchor; remainder spatially allocated,0
+50715,Agrigentum,Sicily,13.582,37.309,53334.0,Hanson-Ortman,0
+50455,Syracusae,Sicily,15.295,37.072,,no separate urban anchor; remainder spatially allocated,0
+50505,Lilybaeum,Sicily,12.437,37.798,,no separate urban anchor; remainder spatially allocated,0
+50486,Caralis,Sardinia_Corsica,9.11,39.215,,no separate urban anchor; remainder spatially allocated,0
+50716,Aleria,Sardinia_Corsica,9.526,42.124,,no separate urban anchor; remainder spatially allocated,0
+50107,Carthago,Maghreb,10.312,36.846,102170.0,Hanson-Ortman,0
+50087,Bulla Regia,Maghreb,8.742,36.564,,no separate urban anchor; remainder spatially allocated,0
+50260,Musti,Maghreb,9.135,36.341,,no separate urban anchor; remainder spatially allocated,0
+50188,Hadrumetum,Maghreb,10.644,35.837,,no separate urban anchor; remainder spatially allocated,0
+50198,Hippo Regius,Maghreb,7.754,36.888,9938.0,Hanson-Ortman,0
+50120,Cirta,Maghreb,6.593,36.362,,no separate urban anchor; remainder spatially allocated,0
+50329,Rusicade,Maghreb,6.912,36.885,,no separate urban anchor; remainder spatially allocated,0
+50206,Iol Caesarea,Maghreb,2.196,36.606,,no separate urban anchor; remainder spatially allocated,0
+50396,Tingi,Maghreb,-5.798,35.792,,no separate urban anchor; remainder spatially allocated,0
+50426,Volubilis,Maghreb,-5.558,34.085,,no separate urban anchor; remainder spatially allocated,0
+50230,Lepcis Magna,Maghreb,14.292,32.637,,no separate urban anchor; remainder spatially allocated,0
+50331,Sabratha,Maghreb,12.484,32.805,4837.0,Hanson-Ortman,0
+50138,Cyrene,Cyrenaica,21.867,32.824,,no separate urban anchor; remainder spatially allocated,0
+50320,Ptolemais,Cyrenaica,20.95,32.707,,no separate urban anchor; remainder spatially allocated,0
+50291,Paraetonium,Egypt,27.225,31.356,,no separate urban anchor; remainder spatially allocated,1
+50017,Alexandria,Egypt,29.91,31.2,410535.0,Hanson-Ortman,1
+50196,Hierakonpolis (Delta),Egypt,30.477,31.018,,no separate urban anchor; remainder spatially allocated,0
+50297,Pelusium,Egypt,32.567,31.043,,no separate urban anchor; remainder spatially allocated,0
+50254,Memphis,Egypt,31.276,30.003,,no separate urban anchor; remainder spatially allocated,0
+50661,Krokodilopolis,Egypt,30.839,29.317,,no separate urban anchor; remainder spatially allocated,0
+50288,Oxyrhynchus,Egypt,30.626,28.672,,no separate urban anchor; remainder spatially allocated,0
+50194,Hermopolis Magna,Egypt,30.804,27.778,,no separate urban anchor; remainder spatially allocated,0
+50244,Lykopolis,Egypt,31.187,27.183,,no separate urban anchor; remainder spatially allocated,0
+50321,Ptolemais Hermiou,Egypt,31.804,26.477,,no separate urban anchor; remainder spatially allocated,0
+50130,Coptos,Egypt,32.805,26.006,,no separate urban anchor; remainder spatially allocated,0
+50150,Thebai,Egypt,32.652,25.701,,no separate urban anchor; remainder spatially allocated,0
+50373,Syene,Egypt,32.905,24.095,,no separate urban anchor; remainder spatially allocated,0
+50131,Corduba,Iberia,-4.78,37.884,19404.0,Hanson-Ortman,0
+50199,Hispalis,Iberia,-5.997,37.382,,no separate urban anchor; remainder spatially allocated,0
+50179,Gades,Iberia,-6.293,36.529,,no separate urban anchor; remainder spatially allocated,0
+50163,Emerita Augusta,Iberia,-6.347,38.915,14841.0,Hanson-Ortman Augusta Emerita,0
+50283,Olisipo,Iberia,-9.145,38.726,,no separate urban anchor; remainder spatially allocated,0
+50082,Bracara Augusta,Iberia,-8.424,41.551,,no separate urban anchor; remainder spatially allocated,0
+50470,Salmantica,Iberia,-5.664,40.964,,no separate urban anchor; remainder spatially allocated,0
+50093,Caesaraugusta,Iberia,-0.872,41.646,7172.0,Hanson-Ortman,0
+50379,Tarraco,Iberia,1.23,41.115,12211.0,Hanson-Ortman,0
+50108,Carthago Nova,Iberia,-0.992,37.605,9498.0,Hanson-Ortman,0
+50713,Malaca,Iberia,-4.422,36.715,,no separate urban anchor; remainder spatially allocated,0
+50250,Massilia,Gaul_Germany,5.363,43.305,,no separate urban anchor; remainder spatially allocated,0
+50429,Lugdunum,Gaul_Germany,4.818,45.758,,no separate urban anchor; remainder spatially allocated,0
+50264,Narbo,Gaul_Germany,3.0,43.197,,no separate urban anchor; remainder spatially allocated,0
+50040,Arelate,Gaul_Germany,4.627,43.687,,no separate urban anchor; remainder spatially allocated,0
+50088,Burdigala,Gaul_Germany,-0.586,44.856,16187.0,Hanson-Ortman,0
+50398,Tolosa,Gaul_Germany,1.434,43.616,17338.0,Hanson-Ortman,0
+50242,Lutetia,Gaul_Germany,2.34,48.85,6767.0,Hanson-Ortman,0
+50124,Augusta Treverorum,Gaul_Germany,6.681,49.761,28211.0,Hanson-Ortman,0
+50012,Ara Agrippinensium,Gaul_Germany,6.943,50.944,13426.0,Hanson-Ortman Colonia Agrippinensis,0
+50257,Mogontiacum,Gaul_Germany,8.256,50.007,,no separate urban anchor; remainder spatially allocated,0
+50157,Durocortorum,Gaul_Germany,4.031,49.262,,no separate urban anchor; remainder spatially allocated,0
+50059,Augustodunum,Gaul_Germany,4.283,46.967,40666.0,Hanson-Ortman,0
+50185,Gesoriacum,Gaul_Germany,1.614,50.724,,no separate urban anchor; remainder spatially allocated,0
+50235,Londinium,Britannia,-0.083,51.52,36851.0,Hanson-Ortman,0
+50160,Eburacum,Britannia,-1.113,53.954,,no separate urban anchor; remainder spatially allocated,0
+50186,Glevum,Britannia,-2.262,51.867,8209.0,Hanson-Ortman,0
+50147,Deva,Britannia,-2.897,53.19,,no separate urban anchor; remainder spatially allocated,0
+50330,Rutupiae,Britannia,1.318,51.302,,no separate urban anchor; remainder spatially allocated,0
+50232,Lindum,Britannia,-0.541,53.237,6034.0,Hanson-Ortman,0
+50420,Vindobona,Danube,16.373,48.21,,no separate urban anchor; remainder spatially allocated,0
+50105,Carnuntum,Danube,16.916,48.121,,no separate urban anchor; remainder spatially allocated,0
+50035,Aquincum,Danube,19.047,47.571,,no separate urban anchor; remainder spatially allocated,0
+50359,Sirmium,Danube,19.609,44.965,,no separate urban anchor; remainder spatially allocated,0
+50356,Singidunum,Danube,20.469,44.818,,no separate urban anchor; remainder spatially allocated,0
+50419,Viminacium,Danube,21.233,44.736,,no separate urban anchor; remainder spatially allocated,0
+50282,Oescus,Danube,24.472,43.707,4291.0,Hanson-Ortman,0
+50276,Novae,Danube,25.385,43.615,,no separate urban anchor; remainder spatially allocated,0
+50336,Salona,Danube,16.5,43.531,,no separate urban anchor; remainder spatially allocated,0
+50350,Serdica,Danube,23.333,42.73,,no separate urban anchor; remainder spatially allocated,0
+50341,Sarmizegethusa,Dacia,22.784,45.522,4291.0,Hanson-Ortman Sarmizegetusa,0
+50030,Apulum,Dacia,23.59,46.067,,no separate urban anchor; remainder spatially allocated,0
+50316,Porolissum,Dacia,23.194,47.168,,no separate urban anchor; remainder spatially allocated,0
+50050,Athenae,Greece,23.721,37.974,58114.0,Hanson-Ortman,0
+50549,Corinthus,Greece,22.886,37.912,63700.0,Hanson-Ortman Corinthia; tentative identification,0
+50389,Thessalonica,Greece,22.966,40.635,70860.0,Hanson-Ortman,0
+50227,Larissa,Greece,22.416,39.639,,no separate urban anchor; remainder spatially allocated,0
+50159,Dyrrhachium,Greece,19.454,41.324,,no separate urban anchor; remainder spatially allocated,0
+50129,Byzantium,Greece,28.985,41.018,,no separate urban anchor; remainder spatially allocated,0
+50306,Philippopolis,Greece,24.735,42.146,,no separate urban anchor; remainder spatially allocated,0
+50023,Ancyra,Anatolia,32.873,39.947,,no separate urban anchor; remainder spatially allocated,0
+50169,Ephesus,Anatolia,27.348,37.939,71587.0,Hanson-Ortman,0
+50363,Smyrna,Anatolia,27.141,38.427,47672.0,Hanson-Ortman,0
+50300,Pergamum,Anatolia,27.181,39.14,56053.0,Hanson-Ortman,0
+50271,Nicaea,Anatolia,29.723,40.436,23429.0,Hanson-Ortman,0
+50272,Nicomedia,Anatolia,29.924,40.77,,no separate urban anchor; remainder spatially allocated,0
+50202,Iconium,Anatolia,32.512,37.866,,no separate urban anchor; remainder spatially allocated,0
+50380,Tarsus,Anatolia,34.901,36.915,,no separate urban anchor; remainder spatially allocated,0
+50347,Sebasteia,Anatolia,37.032,39.748,,no separate urban anchor; remainder spatially allocated,0
+50458,Amisus,Anatolia,36.329,41.304,,no separate urban anchor; remainder spatially allocated,0
+50452,Paphos,Cyprus,32.414,34.758,,no separate urban anchor; remainder spatially allocated,0
+50453,Salamis,Cyprus,33.911,35.177,,no separate urban anchor; remainder spatially allocated,0
+50024,Antiochia,Syria,36.169,36.208,200000.0,"assumed 200,000 scenario anchor (not measured)",1
+50454,Seleukeia Pieria,Syria,35.934,36.119,,no separate urban anchor; remainder spatially allocated,0
+50026,Apamea,Syria,36.406,35.417,11517.0,Hanson-Ortman Apamea tentative,0
+50140,Damascus,Syria,36.309,33.511,,no separate urban anchor; remainder spatially allocated,0
+50290,Palmyra,Syria,38.285,34.559,25091.0,Hanson-Ortman,0
+50073,Berytus,Syria,35.521,33.898,,no separate urban anchor; remainder spatially allocated,0
+50405,Tyrus,Syria,35.198,33.277,,no separate urban anchor; remainder spatially allocated,0
+50094,Caesarea Maritima,Syria,34.898,32.508,,no separate urban anchor; remainder spatially allocated,0
+50213,Ierusalem,Syria,35.234,31.776,,no separate urban anchor; remainder spatially allocated,0
+50181,Gaza,Syria,34.458,31.51,,no separate urban anchor; remainder spatially allocated,0

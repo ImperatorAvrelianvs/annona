@@ -1,0 +1,23 @@
+id,name,region,rank,supply_factor,demand_factor,selection_reason
+50012,Ara Agrippinensium,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50040,Arelate,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50048,Asturica,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50059,Augustodunum,Gaul_Germany,80,0.9,1.15,retained published urban population anchor >= 30000
+50061,Avaricum,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50065,Barcino,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50082,Bracara Augusta,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50088,Burdigala,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50093,Caesaraugusta,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50108,Carthago Nova,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50124,Augusta Treverorum,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50131,Corduba,Iberia,100,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50163,Emerita Augusta,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50179,Gades,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50199,Hispalis,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50250,Massilia,Gaul_Germany,80,0.9,1.15,explicit major port inclusion
+50257,Mogontiacum,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50264,Narbo,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50295,Pax Iulia,Iberia,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50379,Tarraco,Iberia,100,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50418,Vienna,Gaul_Germany,90,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
+50429,Lugdunum,Gaul_Germany,100,0.9,1.15,ORBIS cartographic rank >= 90 (major-site proxy)
